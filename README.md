@@ -20,11 +20,11 @@
 
 </br>
 
-## 📊 GitHub Stat
+<!--## 📊 GitHub Stat
 
 <div align="center">
 <img height="150em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=minwoo1213&show_icons=true&theme=tokyonight" alt="Minwoo's GitHub stats"/>
-</div>
+</div>-->
 
 </br>
 
